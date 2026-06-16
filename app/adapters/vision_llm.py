@@ -35,7 +35,7 @@ def compress_image_for_api(image_path: str, max_size: int = 1024) -> str:
 def extract_with_vision(image_path: str) -> dict:
     """Extract structured JSON from prescription image using Groq's Llama 3.2 Vision."""
 
-    api_key = os.getenv("GROQ_API_KEY")
+    api_key = os.getenv(GROQ_API_KEY)
     if not api_key:
         raise RuntimeError(
             "GROQ_API_KEY environment variable not set. "
@@ -326,7 +326,7 @@ Schema:
 # def extract_with_vision(image_path: str) -> dict:
 #     """Extract structured JSON from prescription image using Groq's Llama 3.2 Vision."""
 
-#     api_key = os.getenv("GROQ_API_KEY", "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")
+#     api_key = os.getenv("GROQ_API_KEY")
 #     if not api_key:
 #         raise RuntimeError(
 #             "GROQ_API_KEY environment variable not set. "
@@ -537,7 +537,7 @@ Schema:
 # def extract_with_vision(image_path: str) -> dict:
 #     """Extract structured JSON from prescription image using Google's Gemini API."""
 
-#     api_key = os.getenv("GEMINI_API_KEY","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")
+#     api_key = os.getenv("GEMINI_API_KEY")
 #     if not api_key:
 #         raise RuntimeError(
 #             "GEMINI_API_KEY environment variable not set. "
