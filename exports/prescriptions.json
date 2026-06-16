@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "source_file": "uploads\\images\\demo_prescription.jpg",
+        "status": "approved",
+        "reviewer_notes": "",
+        "extracted_data": {
+            "patient_name": "Rahul Gandhi\nSonia Gandhi",
+            "prescriber_name": "Dr. George Soros",
+            "prescription_date": "26.05.2014",
+            "medications": [
+                {
+                    "medication_name": "Gelusil",
+                    "dosage": "2",
+                    "unit": "",
+                    "frequency": "Three times a day",
+                    "route": "",
+                    "duration": "Forever",
+                    "special_instructions": "If is very high, to divide India",
+                    "uncertainty_notes": "Rising day trx pain"
+                }
+            ]
+        }
+    }
+]
